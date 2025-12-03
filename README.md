@@ -102,7 +102,7 @@ upi_transaction_analysis_24/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/upi-transaction-analysis-2024.git
+   git clone https://github.com/aditya-ekbote/upi-transaction-analysis-2024.git
    cd upi-transaction-analysis-2024
    ```
 
@@ -195,13 +195,6 @@ All key visualizations are saved in `outputs/figures/`:
 - Peak hour capacity planning
 - Age-group targeted services
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
 
 ## 📝 License
 
@@ -209,10 +202,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📞 Contact
 
-**Your Name**
-- LinkedIn: [linkedin.com/in/yourprofile](linkedin.com/in/yourprofile)
-- Email: your.email@example.com
-- Project Repository: [github.com/yourusername/upi-transaction-analysis-2024](github.com/yourusername/upi-transaction-analysis-2024)
+**Aditya Ekbote**
+- Project Repository: [github.com/aditya-ekbote/upi-transaction-analysis-2024](github.com/aditya-ekbote/upi-transaction-analysis-2024)
 
 ---
 
